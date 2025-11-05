@@ -11,5 +11,6 @@ This project uses machine learning to predict diabetes using the Pima Indians da
 ## Dataset
 Pima Indians Diabetes dataset
 
-## How to run
+## How to run?
 Just run the code in `model.py`
+
